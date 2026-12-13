@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this replication code or auditing protocol, please cite the paper below."
+title: "Do Hard Times Make Heroes, or Only Reveal Them? Life-Course Timing, Elite Networks, and Career Mobility in Qing China, 1760–1912"
+authors:
+  - family-names: "Wu"
+    given-names: "Yonghao"
+    affiliation: "School of Electronic Science and Engineering (School of Microelectronics), South China Normal University, Foshan, Guangdong, China"
+    email: "yonghaowu369@gmail.com"
+year: 2026
+license: MIT

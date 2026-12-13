@@ -1,0 +1,25 @@
+# Portable configuration for Two-Tier Network Revelation (Qing China, 1760-1912)
+# Override root via environment variable: QING_HEROES_ROOT=/path/to/data_root
+paths:
+  raw_data: 01_raw_data
+  analysis_data: 03_analysis_data
+  output_tables: results/tables
+  output_figures: assets/figures
+
+public_data_sources:
+  cgedq_v12:
+    doi: "10.7910/DVN/GMQWVZ"
+    release_date: "2026-10-21"
+  cbdb_sqlite:
+    url: "https://projects.iq.harvard.edu/cbdb"
+    release: "2026-11-28"
+  bai_jia_yang_2023:
+    doi: "10.7910/DVN/0H4HG2"
+  qing_collapse_2023:
+    doi: "10.1371/journal.pone.0289748"
+
+compute_profile:
+  deterministic: true
+  gpu_hours: 0.0
+  approx_cpu_minutes: 15.5
+  peak_ram_mb: 336

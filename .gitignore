@@ -1,0 +1,18 @@
+# Large raw datasets (download directly from public archives)
+01_raw_data/
+02_intermediate/
+03_analysis_data/
+*.sqlite3
+*.db
+*.parquet
+*.tab
+*.dta
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+*.log
+.env
