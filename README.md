@@ -109,15 +109,17 @@ python scripts/11_make_final_hof_figures.py
 ├── results/
 │   └── tables/                     # Retained aggregate empirical CSV outputs
 ├── scripts/
-│   ├── 01_audit_and_clean_cgedq.py # Record audit & 3-hazard reconciliation
-│   ├── 02_run_core_econometrics.py # Macro, summit TWFE DID & 1850 incumbents
-│   ├── 04_v3_robustness_and_cbdb_extended.py
-│   ├── 05_qje_county_network_bridge.py
-│   ├── 08_audit_balance_and_fisher.py
-│   ├── 09_s1_referee_armor.py      # Two-way clustering, PPML, 1,646-county routes
-│   ├── 10_run_kin_network_module.py# High Qing official lineages & CBDB KIN_DATA
-│   ├── 11_make_final_hof_figures.py# Unified 300-DPI figure exporter
-│   └── run_all.py                  # Full end-to-end orchestrator
+│   ├── 01_build_clean_datasets.py      # Record audit & 3-hazard reconciliation
+│   ├── 02_run_all_econometrics.py      # Macro, summit TWFE DID & 1850 incumbents
+│   ├── 04_run_v3_armor_extensions.py   # Attrition LOCF, huibi & CBDB 1720-1889
+│   ├── 05_qje_network_horserace.py     # Hunan 75-county network & exam-tie bridge
+│   ├── 08_run_ssh_final_checks.py      # Baseline balance, saturated FE & Fisher tests
+│   ├── 09_run_stage1_armor_checks.py   # Two-way clustering, PPML & 1,646-county routes
+│   ├── 10_run_kin_network_module.py    # High Qing official lineages & CBDB KIN_DATA
+│   ├── 11_make_final_hof_figures.py    # Unified 300-DPI figure exporter
+│   └── run_all.py                      # Full end-to-end orchestrator
+├── tests/
+│   └── test_repository_integrity.py    # Automated syntax, data & path-sanitization checks
 ├── config.yaml
 ├── requirements.txt
 ├── CITATION.cff
